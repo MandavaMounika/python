@@ -1,0 +1,32 @@
+2026-12-01 14:18:10,909 - my_application - INFO - Application started
+2026-12-01 14:18:10,910 - my_application - WARNING - Low disk space
+2026-12-01 14:18:10,910 - my_application - ERROR - Database connection failed
+2026-12-01 14:18:10,910 - my_application - CRITICAL - Critical application failure
+2026-12-01 14:18:10,912 - my_application - INFO - User registration started
+2026-12-01 14:18:10,912 - my_application - INFO - User registered successfully
+2026-12-01 14:18:10,912 - my_application - INFO - User registration started
+2026-12-01 14:18:10,913 - my_application - WARNING - Registration attempted without username
+2026-12-01 14:18:10,913 - my_application - INFO - Payment processing started
+2026-12-01 14:18:10,914 - my_application - INFO - Payment completed
+2026-12-01 14:18:10,917 - my_application - INFO - Payment processing started
+2026-12-01 14:18:10,918 - my_application - ERROR - Payment validation failed
+Traceback (most recent call last):
+  File "C:\Users\hp\Documents\python\logging\main.py", line 58, in process_payment
+    raise ValueError("Invalid payment amount")
+ValueError: Invalid payment amount
+2026-12-01 14:22:12,514 - my_application - INFO - Application started
+2026-12-01 14:22:12,516 - my_application - WARNING - Low disk space
+2026-12-01 14:22:12,518 - my_application - ERROR - Database connection failed
+2026-12-01 14:22:12,519 - my_application - CRITICAL - Critical application failure
+2026-12-01 14:22:12,520 - my_application - INFO - User registration started
+2026-12-01 14:22:12,521 - my_application - INFO - User registered successfully
+2026-12-01 14:22:12,522 - my_application - INFO - User registration started
+2026-12-01 14:22:12,523 - my_application - WARNING - Registration attempted without username
+2026-12-01 14:22:12,524 - my_application - INFO - Payment processing started
+2026-12-01 14:22:12,524 - my_application - INFO - Payment completed
+2026-12-01 14:22:12,525 - my_application - INFO - Payment processing started
+2026-12-01 14:22:12,525 - my_application - ERROR - Payment validation failed
+Traceback (most recent call last):
+  File "C:\Users\hp\Documents\python\logging\main.py", line 58, in process_payment
+    raise ValueError("Invalid payment amount")
+ValueError: Invalid payment amount

@@ -1,0 +1,28 @@
+{"timestamp": "2026-12-01T08:48:10.909240+00:00", "level": "DEBUG", "logger": "my_application", "message": "Debug information", "module": "main"}
+{"timestamp": "2026-12-01T08:48:10.909775+00:00", "level": "INFO", "logger": "my_application", "message": "Application started", "module": "main"}
+{"timestamp": "2026-12-01T08:48:10.910213+00:00", "level": "WARNING", "logger": "my_application", "message": "Low disk space", "module": "main"}
+{"timestamp": "2026-12-01T08:48:10.910568+00:00", "level": "ERROR", "logger": "my_application", "message": "Database connection failed", "module": "main"}
+{"timestamp": "2026-12-01T08:48:10.910891+00:00", "level": "CRITICAL", "logger": "my_application", "message": "Critical application failure", "module": "main"}
+{"timestamp": "2026-12-01T08:48:10.912146+00:00", "level": "INFO", "logger": "my_application", "message": "User registration started", "module": "main", "user_id": 101, "status": "started"}
+{"timestamp": "2026-12-01T08:48:10.912537+00:00", "level": "INFO", "logger": "my_application", "message": "User registered successfully", "module": "main", "user_id": 101, "status": "success"}
+{"timestamp": "2026-12-01T08:48:10.912901+00:00", "level": "INFO", "logger": "my_application", "message": "User registration started", "module": "main", "user_id": 102, "status": "started"}
+{"timestamp": "2026-12-01T08:48:10.913168+00:00", "level": "WARNING", "logger": "my_application", "message": "Registration attempted without username", "module": "main", "user_id": 102, "status": "failed"}
+{"timestamp": "2026-12-01T08:48:10.913566+00:00", "level": "INFO", "logger": "my_application", "message": "Payment processing started", "module": "main", "user_id": 101}
+{"timestamp": "2026-12-01T08:48:10.914344+00:00", "level": "INFO", "logger": "my_application", "message": "Payment completed", "module": "main", "user_id": 101, "status": "success"}
+{"timestamp": "2026-12-01T08:48:10.917850+00:00", "level": "INFO", "logger": "my_application", "message": "Payment processing started", "module": "main", "user_id": 102}
+{"timestamp": "2026-12-01T08:48:10.918210+00:00", "level": "ERROR", "logger": "my_application", "message": "Payment validation failed", "module": "main", "user_id": 102, "exception": "Traceback (most recent call last):\n  File \"C:\\Users\\hp\\Documents\\python\\logging\\main.py\", line 58, in process_payment\n    raise ValueError(\"Invalid payment amount\")\nValueError: Invalid payment amount"}
+{"timestamp": "2026-12-01T08:48:10.930637+00:00", "level": "INFO", "logger": "my_application", "message": "Health endpoint accessed: /health", "module": "main"}
+{"timestamp": "2026-12-01T08:52:12.513654+00:00", "level": "DEBUG", "logger": "my_application", "message": "Debug information", "module": "main"}
+{"timestamp": "2026-12-01T08:52:12.514849+00:00", "level": "INFO", "logger": "my_application", "message": "Application started", "module": "main"}
+{"timestamp": "2026-12-01T08:52:12.516104+00:00", "level": "WARNING", "logger": "my_application", "message": "Low disk space", "module": "main"}
+{"timestamp": "2026-12-01T08:52:12.518687+00:00", "level": "ERROR", "logger": "my_application", "message": "Database connection failed", "module": "main"}
+{"timestamp": "2026-12-01T08:52:12.519612+00:00", "level": "CRITICAL", "logger": "my_application", "message": "Critical application failure", "module": "main"}
+{"timestamp": "2026-12-01T08:52:12.520949+00:00", "level": "INFO", "logger": "my_application", "message": "User registration started", "module": "main", "user_id": 101, "status": "started"}
+{"timestamp": "2026-12-01T08:52:12.521778+00:00", "level": "INFO", "logger": "my_application", "message": "User registered successfully", "module": "main", "user_id": 101, "status": "success"}
+{"timestamp": "2026-12-01T08:52:12.522406+00:00", "level": "INFO", "logger": "my_application", "message": "User registration started", "module": "main", "user_id": 102, "status": "started"}
+{"timestamp": "2026-12-01T08:52:12.523077+00:00", "level": "WARNING", "logger": "my_application", "message": "Registration attempted without username", "module": "main", "user_id": 102, "status": "failed"}
+{"timestamp": "2026-12-01T08:52:12.524238+00:00", "level": "INFO", "logger": "my_application", "message": "Payment processing started", "module": "main", "user_id": 101}
+{"timestamp": "2026-12-01T08:52:12.524681+00:00", "level": "INFO", "logger": "my_application", "message": "Payment completed", "module": "main", "user_id": 101, "status": "success"}
+{"timestamp": "2026-12-01T08:52:12.525276+00:00", "level": "INFO", "logger": "my_application", "message": "Payment processing started", "module": "main", "user_id": 102}
+{"timestamp": "2026-12-01T08:52:12.525954+00:00", "level": "ERROR", "logger": "my_application", "message": "Payment validation failed", "module": "main", "user_id": 102, "exception": "Traceback (most recent call last):\n  File \"C:\\Users\\hp\\Documents\\python\\logging\\main.py\", line 58, in process_payment\n    raise ValueError(\"Invalid payment amount\")\nValueError: Invalid payment amount"}
+{"timestamp": "2026-12-01T08:52:12.549764+00:00", "level": "INFO", "logger": "my_application", "message": "Health endpoint accessed: /health", "module": "main"}
